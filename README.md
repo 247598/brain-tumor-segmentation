@@ -15,6 +15,4 @@ This project is a team-based AI application for detecting and segmenting brain t
 - Medical image processing
 - MRI data analysis
 
-## Notes
-- This repository includes project documentation and structure for the brain tumor segmentation work.
-- Add model code, dataset instructions, and example results when available.
+
